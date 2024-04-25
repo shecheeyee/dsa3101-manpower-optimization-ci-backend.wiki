@@ -1,2 +1,0 @@
-## What is Shiftly?
-Shiftly is a convenient web application for restaurant managers to view forecasted demand and schedule available manpower cost-effectively on a weekly basis. By ingesting data from various sources such as in-advance bookings and historical data on walk-in customers, this project seeks to leverage data-driven methodologies and automation capabilities to establish an efficient and consistent approach, eradicating human bias and errors, promoting equitable scheduling, and diminishing the managerial workload needed for overseeing the scheduling procedure.
